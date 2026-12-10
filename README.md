@@ -1,3 +1,19 @@
+## webOSArchive's maintained Enyo 2.5
+
+This branch, `2.5-webosarchive`, is the onyx that webOSArchive's Enyo 2 apps build against.
+It starts from upstream's `2.5.1-release` (Enyo 2.5.1.1) and carries the fixes those apps
+need, made here once instead of in each app's copy. Apps take it as a git submodule:
+
+```
+git submodule add -b 2.5-webosarchive https://github.com/webOSArchive/enyo2-onyx.git enyo-app/lib/onyx
+```
+
+Its siblings are [enyo2](https://github.com/webOSArchive/enyo2) and [enyo2-layout](https://github.com/webOSArchive/enyo2-layout), on branches of the same name. `master` is upstream's later
+2.6/2.7 line, which these apps do not use. The `enyojs` repositories are no longer
+maintained; the issue tracker below no longer exists.
+
+---
+
 ### Looking for the issue tracker?
 It's moved to [https://enyojs.atlassian.net](https://enyojs.atlassian.net).
 
